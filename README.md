@@ -94,4 +94,6 @@ If Gemini rate limits are hit, the app automatically falls back to the smarter d
 - saved tailoring history
 - multi-page PDF generation for longer resumes
 - DOCX upload support
-- scoring for ATS match percentage
+- scoring for ATS match percentage 
+planning on starting with ATS match percentage
+
